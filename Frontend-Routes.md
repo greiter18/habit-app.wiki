@@ -1,6 +1,5 @@
 * Root
   * App
-    * HabitIndex
 
 * /login 
   * Session form
