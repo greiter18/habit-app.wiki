@@ -13,4 +13,4 @@
 
 * /user_id/habit
   * habitIndex
-    * wishlistIndexItem
+    * habitIndexitem
